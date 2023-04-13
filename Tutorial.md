@@ -1,4 +1,3 @@
-# Tutorial
 ## Working Enironment
 
 Although **slacube** script works in any folders, a custom working directory
