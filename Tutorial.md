@@ -176,3 +176,4 @@ See `slacube pedestal help`.
 
 ## Interlude: How to Add Bad Channel
 
+![hydra_6437c4ec](https://user-images.githubusercontent.com/55715/231730721-b2c89b6e-bbed-44f5-b91a-7d861f98acad.png)
